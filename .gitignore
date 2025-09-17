@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Lain-lain
+*.user
+*.suo
+*.cache
